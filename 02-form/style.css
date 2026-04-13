@@ -1,0 +1,22 @@
+:root {
+  --padding: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 20px;
+}
+html, body {
+  min-height: min(100%, 100vh);
+}
+body {
+  margin: 0;
+  padding: 1rem 0;
+  font-size: 0.8rem;
+  font-family: sans-serif;
+  line-height: 1.5;
+  overflow-y: auto;
+}
+
