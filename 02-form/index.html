@@ -4,14 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Форма</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <form action="" class="paper-form">
-    <div class="form-title"></div>
-    <div class="form-line">
-      <div class="line-caption"></div>
-      <input type="text" class="input">
+  <main>
+    <div class="flex space-between align-center">
+      <h1>Заполните поля</h1>
+      <p>ну пожалуйста</p>
     </div>
-  </form>
+    <form action="" class="paper-form">
+      <div class="form-sub-title line-offset">Основное</div>
+      <div class="form-line">
+        <div class="line-caption">Имя</div>
+        <input type="text" class="input" placeholder="по паспорту" required>
+      </div>
+      <div class="form-line">
+        <div class="line-caption">Цвет вашего нестроения</div>
+        <input type="color" class="input" value="#0000ff" required>
+      </div>
+      <div class="form-sub-title line-offset">Дополнительное</div>
+      <div class="form-line">
+        <div class="line-caption">Комментарий</div>
+        <textarea class="input" placeholder="Напишите хоть что-нибудь. Если хотите, конечно." required></textarea>
+      </div>
+      <div class="form-line line-offset">
+        <input id="radio01" type="radio" class="input">
+        <label for="radio01">Ну а тут просто полежит радиобатон</label>
+      </div>
+      <div class="form-line line-offset">
+        <input id="check01" type="checkbox" class="input">
+        <label for="check01">Соглашаюсь на всё, что бы вы не придумали и осознаю, что это может означать <a href="#">что угодно</a></label>
+      </div>
+      <div class="form-line line-offset">
+        <button type="submit" class="button">Отправить все мои данные</button>
+      </div>
+    </form>
+  </main>
 </body>
-</html>
+</html> 
