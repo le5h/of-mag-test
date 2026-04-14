@@ -1,5 +1,8 @@
 :root {
-  --padding: 1rem;
+  --padding: 0.75rem;
+  --bg-color: #bbb;
+  --bg-paper: #fff;
+  --offset: 8rem;
 }
 
 * {
@@ -14,9 +17,63 @@ html, body {
 body {
   margin: 0;
   padding: 1rem 0;
-  font-size: 0.8rem;
-  font-family: sans-serif;
+  font-size: 0.65rem;
+  font-family: system-ui, sans-serif;
   line-height: 1.5;
   overflow-y: auto;
+  background-color: var(--bg-color);
 }
 
+main {
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 1rem;
+}
+
+.paper-form {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding);
+  background-color: var(--bg-paper);
+}
+
+.form-sub-title {
+  font-size: 0.9rem;
+}
+
+.form-line {
+  display: flex;
+  align-items: center;
+  gap: var(--padding);
+}
+
+.line-offset {
+  padding-left: calc(var(--offset) + var(--padding));
+}
+
+.line-caption {
+  min-width: var(--offset);
+  text-align: right;
+}
+
+.input[type="text"],
+textarea.input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
+
+.flex {
+  display: flex;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.align-center {
+  align-items: center;
+}
