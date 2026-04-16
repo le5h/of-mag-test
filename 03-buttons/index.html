@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кнопки</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { font-size: 20px; }
+    body { margin: 0; padding: 1rem; }
+    .rows { display: flex; gap: 1rem; }
+    .col { display: flex; flex-direction: column; gap: 1rem; }
+  </style>
+  <link rel="stylesheet" href="buttons.css">
+</head>
+<body>
+  <div class="rows">
+    <div class="col">
+      <button class="button">Просмотреть</button>
+      <button disabled class="button">Просмотреть</button>
+      <button class="button btn-arrow">Просмотреть</button>
+      <button disabled class="button btn-arrow">Просмотреть</button>
+    </div>
+    <div class="col">
+      <button class="button btn-outlined">Просмотреть</button>
+      <button disabled class="button btn-outlined">Просмотреть</button>
+      <button class="button btn-filled">Просмотреть</button>
+      <button disabled class="button btn-filled">Просмотреть</button>
+    </div>
+    <div class="col">
+      <button class="button btn-outlined btn-success">Просмотреть</button>
+      <button disabled class="button btn-outlined btn-success">Просмотреть</button>
+      <button class="button btn-filled btn-success">Просмотреть</button>
+      <button disabled class="button btn-filled btn-success">Просмотреть</button>
+    </div>
+    <div class="col">
+      <button class="button btn-outlined btn-danger">Просмотреть</button>
+      <button disabled class="button btn-outlined btn-danger">Просмотреть</button>
+      <button class="button btn-filled btn-danger">Просмотреть</button>
+      <button disabled class="button btn-filled btn-danger">Просмотреть</button>
+    </div>
+    <div class="col">
+      <button class="button btn-outlined btn-primary">Просмотреть</button>
+      <button disabled class="button btn-outlined btn-primary">Просмотреть</button>
+      <button class="button btn-filled btn-primary">Просмотреть</button>
+      <button disabled class="button btn-filled btn-primary">Просмотреть</button>
+    </div>
+  </div>
+</body>
+</html>
