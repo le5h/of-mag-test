@@ -37,7 +37,7 @@
 .button:active {
   filter: brightness(0.9);
 }
-.button:disabled{
+.button:disabled {
   opacity: 0.66;
   cursor: not-allowed;
   background-color: var(--button-bg);
@@ -54,9 +54,10 @@
   border-width: 2px;
   padding: 7px 11px;
 }
-.button.btn-outlined:disabled {
+.btn-outlined.button:disabled {
   border-color: var(--button-default);
 }
+
 .btn-outlined.btn-success {
   border-color: var(--button-success);
 }
@@ -69,7 +70,8 @@
 
 /* filled buttons */
 
-.btn-filled, .btn-filled:disabled {
+.btn-filled,
+.btn-filled:disabled {
   background-color: var(--button-default);
   border-color: transparent;
 }
@@ -106,7 +108,3 @@
 .btn-arrow:disabled::after {
   border-left-color: var(--button-default);
 }
-
-/* icon buttons */
-
-.btn-icon {}
