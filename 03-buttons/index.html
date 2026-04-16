@@ -8,10 +8,11 @@
     * { box-sizing: border-box; }
     html { font-size: 20px; }
     body { margin: 0; padding: 1rem; }
-    .rows { display: flex; gap: 1rem; }
+    .rows { display: flex; flex-wrap: wrap; gap: 1rem; }
     .col { display: flex; flex-direction: column; gap: 1rem; }
   </style>
   <link rel="stylesheet" href="buttons.css">
+  <link rel="stylesheet" href="icons.css">
 </head>
 <body>
   <div class="rows">
@@ -44,6 +45,13 @@
       <button disabled class="button btn-outlined btn-primary">Просмотреть</button>
       <button class="button btn-filled btn-primary">Просмотреть</button>
       <button disabled class="button btn-filled btn-primary">Просмотреть</button>
+    </div>
+    <div class="rows">
+      <button class="button"><span class="icon i-edit"></span> Редактировать</button>
+      <button class="button"><span class="icon i-upload"></span> Выгрузить в Excel</button>
+      <button class="button"><span class="icon i-delete"></span> Удалить список</button>
+      <button class="button"><span class="icon i-print"></span> Распечатать</button>
+      <button class="button"><span class="icon i-download"></span> Загрузить из файла</button>
     </div>
   </div>
 </body>
