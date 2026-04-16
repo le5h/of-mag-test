@@ -1,0 +1,112 @@
+:root {
+  --button-font-size: 12px;
+  --button-font-family: Arial, system-ui, sans-serif;
+
+  --button-color: #111111;
+  --button-color-reverse: #ffffff;
+  
+  --button-bg: #ebebeb;
+
+  --button-border-radius: 4px;
+
+  --button-transition: all 0.1s ease-in-out;
+
+  --button-default: #afafaf;
+  --button-success: #6e9735;
+  --button-danger: #ca130c;
+  --button-primary: #007bff;
+
+  --button-arrow: #dc241f;
+}
+
+.button {
+  padding: 8px 12px;
+  line-height: 1;
+  font-size: var(--button-font-size);
+  font-family: var(--button-font-family);
+  color: var(--button-color);
+  background-color: var(--button-bg);
+  border: 1px solid var(--button-default);
+  border-radius: var(--button-border-radius);
+  transition: var(--button-transition);
+  cursor: pointer;
+}
+.button:hover {
+  filter: brightness(1.1);
+}
+.button:active {
+  filter: brightness(0.9);
+}
+.button:disabled{
+  opacity: 0.66;
+  cursor: not-allowed;
+  background-color: var(--button-bg);
+  border-color: var(--button-default);
+  filter: brightness(1);
+}
+.button:focus {
+  outline-color: var(--button-color);
+}
+
+/* outlined buttons */
+
+.btn-outlined {
+  border-width: 2px;
+  padding: 7px 11px;
+}
+.button.btn-outlined:disabled {
+  border-color: var(--button-default);
+}
+.btn-outlined.btn-success {
+  border-color: var(--button-success);
+}
+.btn-outlined.btn-danger {
+  border-color: var(--button-danger);
+}
+.btn-outlined.btn-primary {
+  border-color: var(--button-primary);
+}
+
+/* filled buttons */
+
+.btn-filled, .btn-filled:disabled {
+  background-color: var(--button-default);
+  border-color: transparent;
+}
+
+.btn-filled.btn-success {
+  color: var(--button-color-reverse);
+  background-color: var(--button-success);
+}
+
+.btn-filled.btn-danger {
+  color: var(--button-color-reverse);
+  background-color: var(--button-danger);
+}
+
+.btn-filled.btn-primary {
+  color: var(--button-color-reverse);
+  background-color: var(--button-primary);
+}
+
+/* arrow buttons */
+
+.btn-arrow::after {
+  --arrow-size: 4px;
+  display: inline-block;
+  content:  "";
+  margin-left: 5px;
+  width: 0;
+  height: 0;
+  border-top: var(--arrow-size) solid transparent;
+  border-bottom: var(--arrow-size) solid transparent;
+  border-left: var(--arrow-size) solid var(--button-arrow);
+}
+
+.btn-arrow:disabled::after {
+  border-left-color: var(--button-default);
+}
+
+/* icon buttons */
+
+.btn-icon {}
