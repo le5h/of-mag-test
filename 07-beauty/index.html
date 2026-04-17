@@ -17,30 +17,41 @@
 
     .button-beauty {
       --shadow-intensity: 0.4;
+      --overlay-color: #ffffff00;
+      --bevel-top-offset: 10px;
+      --bevel-bottom-offset: -10px;
+      --inner-shadow-color: rgba(255,255,255,0.2);
+      --inner-shadow-size: 0px;
       padding: 12px 24px;
       font-size: 13px;
       font-weight: bold;
       line-height: 1;
       color: #ececec;
       background-color: #416d9f;
-      background-image: linear-gradient(to bottom, rgba(255,255,255,0.07), rgba(0,0,0,0.07));
-      background-blend-mode: screen;
+      background-image:
+        linear-gradient(to bottom, var(--overlay-color), var(--overlay-color)), /* overlay */
+        linear-gradient(to bottom, rgba(255,255,255,0.07), rgba(0,0,0,0.07)); /* gradient */
+      background-blend-mode: overlay;
       border: 1px solid #1c4474;
       border-radius: 2rem;
       text-shadow: 0 -1px 0 rgba(0,0,0,0.4);
       box-shadow:
-        inset 0 1px 0 rgba(255,255,255,0.2),
-        inset 0 0 0 1px rgba(255,255,255,0.1),
-        inset 0 10px 9px -3px rgba(255,255,255,0.17),
-        inset 0 -10px 9px -3px rgba(0,0,0,0.12),
-        0 2px 4px rgba(0,0,0,var(--shadow-intensity));
-      transition: all 0.3s ease-out;
+        inset 0 1px var(--inner-shadow-size) var(--inner-shadow-color), /* inner shadow */
+        inset 0 0 0 1px rgba(255,255,255,0.1), /* inner glow */
+        inset 0 var(--bevel-top-offset) 9px -3px rgba(255,255,255,0.17), /* bevel top */
+        inset 0 var(--bevel-bottom-offset) 9px -3px rgba(0,0,0,0.12), /* bevel bottom */
+        0 2px 4px rgba(0,0,0,var(--shadow-intensity)); /* shadow */
+      transition: all 0.2s ease-out;
     }
     .button-beauty:hover {
-
+      --overlay-color: #ffffff19;
     }
     .button-beauty:active {
       --shadow-intensity: 0;
+      --bevel-top-offset: -10px;
+      --bevel-bottom-offset: 10px;
+      --inner-shadow-color: rgba(0,0,0,0.4);
+      --inner-shadow-size: 5px;
     }
   </style>
 </head>
