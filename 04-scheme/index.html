@@ -5,8 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Схема</title>
   <style>
+    :root {
+      --grid-hash-size: 30px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      color: #fff;
+      background-color: #2d333b;
+    }
     .scheme {
       display: grid;
+    }
+    .s-block {
+      color: #202020;
+      background-color: #eee;
+      padding: 10px;
+      text-align: center;
+      width: calc(var(--grid-hash-size) * 5);
     }
   </style>
 </head>
